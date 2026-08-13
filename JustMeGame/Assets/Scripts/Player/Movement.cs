@@ -16,8 +16,8 @@ namespace Player {
             );
         }
         
-        [SerializeField]
-        private float speed = 5;
+        [field: SerializeField]
+        float Speed { get; set; } = 5;
 
 
         void Start() =>
@@ -25,7 +25,7 @@ namespace Player {
         
         
         void Update() =>
-            controller.Move(Direction * (speed * Time.deltaTime));
+            controller.Move(Direction * (Speed * Time.deltaTime));
 
         public void OnMove(InputAction.CallbackContext context) =>
             Direction = context.ReadValue<Vector2>();
