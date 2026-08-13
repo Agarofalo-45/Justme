@@ -9,7 +9,11 @@ namespace Player {
         Vector3 direction;
         Vector3 Direction {
             get => direction;
-            set => direction = new(value.x, 0, value.y);
+            set => direction = new(
+                x: value.x,
+                y: 0,
+                z: value.y
+            );
         }
         
         [SerializeField]
